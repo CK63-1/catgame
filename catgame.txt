@@ -1,0 +1,225 @@
+test
+
+intro: #
+What?
+You wake up in an unknown place.
+You are set down by a pair of machine claws. 
+
+intro 2: #
+
+A figure materialised next to you. For a split second, you saw it. It had black hair, pointy ears atop its head and blue eyes.
+'So you're awake.'
+'Ahead of you is a labyrinth that many have failed. There is no way but forward.'
+You stumble back, looking for the source of the voice. Nothing but darkness.
+'You must kill all the monsters in you way to get through.'
+A light flickers on. In front is a door.
+'But beware, for if you get too many answers wrong, you'll face my punishments!'You'll have to get through a series of 21 rooms. You have 30 segments of time. 
+
+quadratic game first intro: #
+
+You look around the room.
+A single clock hangs on the wall. 
+The peculiar door in front of you catches your attention.
+It's simple and wooden, but you know you can't break it down.
+A slip of paper on the ground reads: 'Solve the equation. If you get it wrong, you will be punished.
+Of course, if you can't do the question, no problem. Just skip it. But you'll still be punished.
+Enter smaller number first. If there's only one answer, enter it twice.
+
+quadratic game correct: #
+The number on the keypad turns green. 
+You breathe a sigh of relief and open the door.
+
+quadratic game wrong: #
+The number on the keypad turns red.
+You look around anxiously, as if waiting for something to happen.
+Suddenly, a jolt of electricity passes through you. You're certainly not used to it.
+You flinch.
+You see the clock on the wall suddenly speed up and whiz around.
+When it halts, you realise that you have lost two segments of time.
+Dangit. 
+The door unlocks.
+
+quadratic game skip: #
+Your hand quivers as it gently rests upon the "skip" button.
+You look around anxiously, as if waiting for something to happen.
+Suddenly, a jolt of electricity passes through you. You're certainly not used to it.
+You flinch.
+You see the clock on the wall suddenly speed up and whiz around.
+When it halts, you realise that you have lost two segments of time.
+The door unlocks.
+
+monster game intro: #
+In front of you sits three boxes. All of them are cardboard, and easily opened.
+Knowing how this place is, you should probably pick a box. 
+However, you have no way of knowing which box is alright to touch.
+Which box do you choose?
+
+monster game monster encounter: #
+Just as your hand lifts open the cover of the box, A creature jumps out. 
+It snaps at your hand, almost severing it with those sharp teeth.
+Luckily, it's not larger than you are. You can probably beat it with the sword in the emergency locker.
+What does the locker say again?
+
+monster game win: #
+The locker opens, and you take out the sword and swipe it against the creature.
+It explodes in a puff of black smoke upon being slashed by the sword.
+The door opens.
+
+monster game lost prologue:
+The monster strikes again on your selection bar, shattering the time gauge.
+You stumble back as a shield forms around you.
+
+Dragon encounter:
+
+Dragon Encounter:
+
+You force open the final door. 
+In the ominous chamber ahead, a colossal beast looms. 
+Its wings stretch lazily in the darkness. 
+Suddenly, a giant eye, radiant yellow like the sun, fixates on you. 
+Another eye opens, followed by yet another until all eight monstrous eyes focus on your presence. 
+The creature rises with a deafening roar, causing rocks to tumble from the cavern ceiling. 
+Escape becomes paramount.
+
+Clutching your sword, you run to face it on.
+
+
+
+Amid the chaos, you notice movement behind the dragon—a pile of fluff. 
+Another adversary? Your guard remains up as the fluff starts to stir. 
+To your surprise, it's not hostile. 
+What could it be? 
+
+A heap of CATS?
+They bear an uncanny resemblance to you.
+
+Huh.
+
+Could they be past victims of the maze? Was that what you would become? 
+It's best not to think about it.
+
+
+The dragon appears to struggle against unseen restraints. 
+Chains, perhaps? It seems that something keeps the dragon confined—maybe against its will.
+
+Cait's Entrance:
+
+As the dragon wrestles with invisible bonds, a gentle voice resonates. 
+'The figure' turns towards the dragon, assumedly the commander. 
+She gazes into your eyes before raising her left hand. 
+The dragon's resistance intensifies.
+
+No Potion Ending:
+
+For a moment, it appears to break free from mental constraints, but sinisterly resumes its stare. 
+Cait expresses gratitude for your unwitting help. 
+The dragon lunges at you. 
+
+Spotting a crack in the wall, you dive through it. 
+The dragon's eyes flicker toward the crack before everything goes dark.
+
+...
+
+You find yourself in an unknown place. At least you're human again. 
+As you explore, the world seems normal. People go about their daily lives, but some faces aren't entirely human. 
+Creatures like dog guys and bird girls coexist. Curiosity about these new beings piques your interest. 
+You can't help but think of what happened to those cats back there.
+For now, you should just relax and go on with your life.
+______
+
+Secret ending:
+The dragon rises, glaring down at the figure. Shock registers on her face. 
+A fiery blast is unleashed towards the figure, who flickers but survives. Enraged, the dragon lunges at her.
+"Cait! You took everything from me! I don't even know my own name!" The dragon howls, blowing another plume of fire over Cait.
+
+Cait, nervous but determined, laughs. "Alright, I'll show you why I sent you here." 
+She disappears, and suddenly, you and the dragon are in a room filled with fluid-filled chambers.
+In most of the chambers, a single person is suspended inside. 
+Some figures look distinctly...inhuman. A bird-man in a green hoodie floats in one chamber. 
+In another, a young girl in a red dress hovers. A few chambers lack liquid, with no occupants. 
+Screens display vitals, and a holographic screen reveals an apocalyptic scene.
+
+Cait returns, and the dragon demands answers. 
+"Why did you do this to me? You took away everything!"
+Cait, facing the dragon, sighs. 
+"Because you were the first to wake up unexpectedly. The maze wasn't ready, and I had to do something to prevent you from going insane."
+"You became our failsafe, the guardian of the maze."
+
+Infuriated, the dragon attacks Cait again, its claws raking at her direction. Cait flickers but stands her ground.
+
+"Now, hold on, Zelgur!" Cait implores. "Let me show you what we were trying to prevent."
+She points at the screen.
+"In return for your lost memories and time, we saved you from an apocalyptic world," Cait explains. 
+"Magic caused chaos, and wars waged on. The ultimate reset spell was enacted to make 'hybrids' normal, but it set humanity back by around two thousand years. "
+"You were saved by the foresight-holding twin and placed under suspended animation."
+
+"Kidnapped or not, you still stole my life!"
+
+Cait continues, "We created this labyrinth to protect those saved, to ease their transition into a changed world. "
+"Zelgur, you're essential to maintaining the maze's integrity. And you too, Aspen."
+
+Zelgur looks at you, confusion still evident. "This-this little guy? They're important?"
+
+Cait gives you both a choice: return to your time without memory or stay in the labyrinth with temporary immortality to maintain its systems.
+The decision hangs in the air as you and Zelgur weigh the options before you.
+
+
+
+
+
+
+
+
+
+Transformations:
+
+ears:
+You stumble forward as a sudden pain tugs at your head.
+You grit your teeth as your ears start tingling.
+An uncomfortable, gut-wrenching screech attacks your ears.
+It's as if they are being stretched, like bubble gum or something.
+When you stand up properly, you pat at your head. 
+A pair of cat ears adorns your head. 
+Oh well.
+
+fur 1:
+A prickling sensation attacks your skin.
+It spreads over your face, streaking across the surface in waves.
+
+
+fur 2 
+
+feet
+
+tail
+
+paws
+
+muzzle
+
+quad
+
+shrink
+
+
+
+
+PUT IN A LIST, WON'T BE USED BY extr_lines:
+
+messages that are given based on tf stage:
+transformlist=[
+    "You're still human. Emphasis on the 'still', 'cuz you know that's gonna change very soon.",
+    "A pair of cute cat ears adorn your head. Well, at least your hearing is better.",
+    "What a fluffy neck! Your little triangular nose looks quite nice too. Still, you gotta get out of here quick.",
+    "Hey, at least you're not overheating. Your feet feel kinda itchy...",
+    "You're gonna have to walk tiptoe from now on. Better hold on to those potions, you may not be able to use them later!",
+    "Perhaps you could try using your tail as a weapon? to hold your potions?",
+    "Well there goes the potions. On the bright side, you have claws now. Maybe you could lockpick with them?",
+    "That muzzle may seem unnatural, but you will have to get used to it. ",
+    "You can't help but wonder about the final boss looming at the end of the maze. Can you fight it on all fours?",
+    "You're shrinking. You've got to get out of here before your mind fades..."               
+]
+something something opposable thumbs
+
+
+messages that are given based on room number:

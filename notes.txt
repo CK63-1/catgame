@@ -1,0 +1,11 @@
+Buttons may grant a potion, nothing, or a monster.
+(The potion monsters haven't been implemented yet.)
+
+Too many transformation stages can get rid of your ability to rewind time through potions permanently.
+
+The normal doors have simple quadratic algebra equations.
+The box monsters have simple cubic algebra questions.
+The potion monsters have guessing games.
+
+
+To get the true ending: Something in room 16. 
